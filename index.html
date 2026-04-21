@@ -1,0 +1,511 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>曜科智造 | 新兴制造业解决方案官网</title>
+    <meta
+      name="description"
+      content="曜科智造聚焦精密制造、自动化装配、质量检测与数字化交付，为新能源、医疗器械、半导体与航空航天行业提供可信赖的制造解决方案。"
+    />
+    <meta
+      name="keywords"
+      content="新兴制造业, 精密制造, 自动化产线, 工业官网, 制造业解决方案, 智能制造"
+    />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:title" content="曜科智造 | 新兴制造业解决方案官网" />
+    <meta
+      property="og:description"
+      content="以精密制造、自动化装配与质量管理为核心，为高标准产业链打造更快落地、更稳交付的制造能力。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <script>
+      (function () {
+        var savedTheme = localStorage.getItem("lumacore-theme");
+        var theme = savedTheme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "曜科智造",
+        "description": "面向高端制造业的精密制造与自动化解决方案服务商。",
+        "telephone": "+86-755-8658-2028",
+        "email": "hello@lumacore-mfg.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "深圳市南山区智造大道 88 号",
+          "addressLocality": "深圳",
+          "addressRegion": "广东",
+          "postalCode": "518000",
+          "addressCountry": "CN"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳转至主要内容</a>
+
+    <div class="site-shell">
+      <header class="site-header" id="top">
+        <div class="brand-lockup">
+          <a class="brand-mark" href="#top" aria-label="曜科智造首页">
+            <span class="brand-icon" aria-hidden="true"></span>
+            <span class="brand-copy">
+              <strong translate="no">曜科智造</strong>
+              <span data-i18n="brandTag">Precision Systems for Emerging Industry</span>
+            </span>
+          </a>
+        </div>
+
+        <button
+          class="mobile-toggle circle-button"
+          type="button"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="打开导航"
+        >
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="主导航">
+          <a href="#solutions" data-i18n="navSolutions">解决方案</a>
+          <a href="#cases" data-i18n="navCases">客户案例</a>
+          <a href="#technology" data-i18n="navTech">技术能力</a>
+          <a href="#about" data-i18n="navAbout">关于我们</a>
+          <a href="#insights" data-i18n="navInsights">新闻中心</a>
+          <a href="#contact" data-i18n="navContact">联系我们</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="ghost-pill" type="button" id="search-trigger">
+            <span data-i18n="searchButton">智能搜索</span>
+            <span class="shortcut" aria-hidden="true">Ctrl K</span>
+          </button>
+          <button class="ghost-pill" type="button" id="theme-toggle" aria-live="polite">
+            <span data-i18n="themeToggle">夜间模式</span>
+          </button>
+          <button class="ghost-pill" type="button" id="locale-toggle">
+            <span data-i18n="localeButton">EN</span>
+          </button>
+          <button class="solid-pill" type="button" data-open-quote>
+            <span data-i18n="ctaQuote">立即询价</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="main-content">
+        <section class="hero-section reveal-on-scroll">
+          <div class="hero-gradient" aria-hidden="true"></div>
+          <div class="hero-content">
+            <div class="section-chip light-chip" data-i18n="heroEyebrow">EMERGING MANUFACTURING SYSTEM</div>
+            <h1 data-i18n="heroTitle">为高标准产业链打造更快落地的精密制造能力</h1>
+            <p class="hero-description" data-i18n="heroDescription">
+              覆盖精密加工、自动化装配、质量检测与全球交付，让新能源、医疗器械、半导体和航空航天项目从样件验证一路顺滑迈向量产。
+            </p>
+            <div class="hero-actions">
+              <a class="white-pill" href="#solutions" data-i18n="ctaExplore">了解解决方案</a>
+              <button class="glass-pill" type="button" data-open-quote>
+                <span data-i18n="ctaDiscuss">获取项目报价</span>
+              </button>
+            </div>
+            <div class="hero-badges" id="hero-badges"></div>
+          </div>
+
+          <div class="hero-stage">
+            <article class="hero-card primary">
+              <div class="hero-card-label" data-i18n="heroCardLabel">FLAGSHIP CELL</div>
+              <h2 data-i18n="heroCardTitle">柔性电驱总成装配岛</h2>
+              <p data-i18n="heroCardDescription">模块化工位在 48 小时内切换工艺，支持多品类并线生产。</p>
+              <dl>
+                <div>
+                  <dt data-i18n="heroMetricPrecision">定位精度</dt>
+                  <dd>±0.005mm</dd>
+                </div>
+                <div>
+                  <dt data-i18n="heroMetricYield">量产良率</dt>
+                  <dd>99.82%</dd>
+                </div>
+              </dl>
+            </article>
+
+            <article class="hero-card secondary">
+              <div class="hero-card-label" data-i18n="heroLabLabel">LIVE FACTORY DATA</div>
+              <ul>
+                <li><span data-i18n="heroDataRamp">项目爬坡周期</span><strong>12周</strong></li>
+                <li><span data-i18n="heroDataDelivery">年度交付模组</span><strong>180万+</strong></li>
+                <li><span data-i18n="heroDataCountries">服务国家</span><strong>27</strong></li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="command-section reveal-on-scroll" aria-labelledby="command-title">
+          <div class="command-header">
+            <div class="section-chip" data-i18n="commandEyebrow">OPERATING PRINCIPLES</div>
+            <h2 id="command-title" data-i18n="commandTitle">把复杂制造项目拆成可沟通、可验证、可复制的执行单元</h2>
+          </div>
+          <div class="command-grid">
+            <article class="command-card">
+              <strong data-i18n="commandCard1Title">行业场景优先</strong>
+              <p data-i18n="commandCard1Text">从行业约束、应用场景和量产目标切入，而不是先推单一设备。</p>
+            </article>
+            <article class="command-card">
+              <strong data-i18n="commandCard2Title">交付节奏可视化</strong>
+              <p data-i18n="commandCard2Text">把需求校准、样机验证、FAT 和量产爬坡拆成客户能实时理解的里程碑。</p>
+            </article>
+            <article class="command-card">
+              <strong data-i18n="commandCard3Title">质量体系前置</strong>
+              <p data-i18n="commandCard3Text">在方案阶段同步考虑追溯、认证、审厂与合规，减少后期返工。</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="trust-section reveal-on-scroll" aria-labelledby="trust-title">
+          <div class="section-heading">
+            <div class="section-chip" data-i18n="trustEyebrow">TRUST SIGNALS</div>
+            <h2 id="trust-title" data-i18n="trustTitle">把可信交付转化为可以快速理解的数据语言</h2>
+          </div>
+          <div class="stats-grid" id="stats-grid"></div>
+          <div class="trust-row">
+            <div class="badge-cluster" id="certification-cluster"></div>
+            <div class="logo-wall" id="logo-wall"></div>
+          </div>
+        </section>
+
+        <section class="solutions-section reveal-on-scroll" id="solutions" aria-labelledby="solutions-title">
+          <div class="section-heading split-heading">
+            <div>
+              <div class="section-chip" data-i18n="solutionsEyebrow">SOLUTIONS CENTER</div>
+              <h2 id="solutions-title" data-i18n="solutionsTitle">按行业与场景组织产品，而不是仅仅罗列设备</h2>
+            </div>
+            <p data-i18n="solutionsDescription">
+              结合站内搜索、实时筛选与参数对比，帮助客户在 3 次点击内定位适配方案。
+            </p>
+          </div>
+
+          <div class="toolbar-panel">
+            <div class="toolbar-group">
+              <label class="toolbar-label" for="solution-search" data-i18n="filterSearchLabel">搜索</label>
+              <input id="solution-search" class="toolbar-input" type="search" autocomplete="off" spellcheck="false" placeholder="搜索型号、行业或关键词…" />
+            </div>
+            <div class="toolbar-group">
+              <span class="toolbar-label" data-i18n="filterIndustryLabel">行业</span>
+              <div class="chip-group" id="industry-filters"></div>
+            </div>
+            <div class="toolbar-group">
+              <span class="toolbar-label" data-i18n="filterSceneLabel">场景</span>
+              <div class="chip-group" id="scene-filters"></div>
+            </div>
+            <div class="toolbar-group">
+              <span class="toolbar-label" data-i18n="filterTypeLabel">类型</span>
+              <div class="chip-group" id="type-filters"></div>
+            </div>
+            <div class="toolbar-group compact">
+              <label class="toolbar-label" for="solution-sort" data-i18n="sortLabel">排序</label>
+              <select id="solution-sort" class="toolbar-select"></select>
+            </div>
+          </div>
+
+          <div class="solution-grid" id="solution-grid"></div>
+
+          <aside class="compare-panel" id="compare-panel" aria-live="polite">
+            <div class="compare-header">
+              <div>
+                <div class="section-chip" data-i18n="compareEyebrow">COMPARE</div>
+                <h3 data-i18n="compareTitle">参数对比</h3>
+              </div>
+              <button class="ghost-pill" type="button" id="clear-compare" data-i18n="clearCompare">清空</button>
+            </div>
+            <p class="compare-empty" id="compare-empty" data-i18n="compareEmpty">
+              最多勾选 4 个方案进行参数对比。
+            </p>
+            <div class="compare-table-wrap" id="compare-table-wrap"></div>
+          </aside>
+        </section>
+
+        <section class="technology-section reveal-on-scroll" id="technology" aria-labelledby="technology-title">
+          <div class="section-heading split-heading">
+            <div>
+              <div class="section-chip" data-i18n="techEyebrow">TECHNOLOGY CAPABILITY</div>
+              <h2 id="technology-title" data-i18n="techTitle">研发、制造、品控与交付，用完整链路定义硬实力</h2>
+            </div>
+            <p data-i18n="techDescription">
+              从实验室验证到产线爬坡，我们把关键节点拆成可追踪、可证明、可复用的能力模块。
+            </p>
+          </div>
+          <div class="capability-grid" id="capability-grid"></div>
+          <div class="process-layout">
+            <article class="process-board">
+              <div class="section-chip" data-i18n="processEyebrow">DELIVERY FLOW</div>
+              <ol class="process-steps" id="process-steps"></ol>
+            </article>
+            <article class="visual-board">
+              <div class="section-chip" data-i18n="certEyebrow">QUALITY STACK</div>
+              <div class="quality-stack" id="quality-stack"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="cases-section reveal-on-scroll" id="cases" aria-labelledby="cases-title">
+          <div class="section-heading split-heading">
+            <div>
+              <div class="section-chip" data-i18n="casesEyebrow">CASE LIBRARY</div>
+              <h2 id="cases-title" data-i18n="casesTitle">让客户成果成为说服下一位客户的最好证据</h2>
+            </div>
+            <p data-i18n="casesDescription">
+              用行业标签、挑战拆解、成果数据和项目周期，快速构建可信度。
+            </p>
+          </div>
+          <div class="chip-group" id="case-filters"></div>
+          <div class="case-grid" id="case-grid"></div>
+        </section>
+
+        <section class="about-section reveal-on-scroll" id="about" aria-labelledby="about-title">
+          <div class="section-heading split-heading">
+            <div>
+              <div class="section-chip" data-i18n="aboutEyebrow">ABOUT US</div>
+              <h2 id="about-title" data-i18n="aboutTitle">从工艺工程师文化出发，形成面向未来制造的组织能力</h2>
+            </div>
+            <p data-i18n="aboutDescription">
+              这里不仅展示企业简介，也呈现发展里程碑、使命愿景和关键团队。
+            </p>
+          </div>
+          <div class="about-layout">
+            <article class="about-story">
+              <p data-i18n="aboutStory">
+                曜科智造成立于 2012 年，起步于高精度夹治具研发，现已成长为面向新能源、医疗器械、半导体与航空航天的制造系统供应商。
+              </p>
+              <div class="mission-grid" id="mission-grid"></div>
+            </article>
+            <article class="timeline-card">
+              <div class="section-chip" data-i18n="timelineEyebrow">TIMELINE</div>
+              <div class="timeline-list" id="timeline-list"></div>
+            </article>
+          </div>
+          <div class="team-grid" id="team-grid"></div>
+        </section>
+
+        <section class="insights-section reveal-on-scroll" id="insights" aria-labelledby="insights-title">
+          <div class="section-heading split-heading">
+            <div>
+              <div class="section-chip" data-i18n="insightsEyebrow">INSIGHTS & RESOURCES</div>
+              <h2 id="insights-title" data-i18n="insightsTitle">让官网从静态名片升级为持续生长的知识库</h2>
+            </div>
+            <p data-i18n="insightsDescription">
+              企业新闻、行业洞察与下载中心统一收纳，为 SEO 和销售转化提供长期资产。
+            </p>
+          </div>
+
+          <div class="tab-row" id="insight-tabs"></div>
+          <div class="insight-grid" id="insight-grid"></div>
+        </section>
+
+        <section class="conversion-band reveal-on-scroll" aria-labelledby="conversion-title">
+          <div class="conversion-copy">
+            <div class="section-chip light-chip" data-i18n="conversionEyebrow">PROJECT CONVERSION</div>
+            <h2 id="conversion-title" data-i18n="conversionTitle">如果你已经有目标节拍、工艺边界或交付期限，我们可以直接进入方案校准</h2>
+            <p data-i18n="conversionDescription">适合正在准备打样、量产切换、产线升级或海外项目导入的团队。</p>
+          </div>
+          <div class="conversion-actions">
+            <button class="white-pill" type="button" data-open-quote>
+              <span data-i18n="conversionPrimary">提交项目需求</span>
+            </button>
+            <a class="glass-pill" href="#solutions" data-i18n="conversionSecondary">先看解决方案</a>
+          </div>
+        </section>
+
+        <section class="contact-section reveal-on-scroll" id="contact" aria-labelledby="contact-title">
+          <div class="section-heading split-heading">
+            <div>
+              <div class="section-chip" data-i18n="contactEyebrow">CONTACT & INQUIRY</div>
+              <h2 id="contact-title" data-i18n="contactTitle">让询盘入口始终可见，也让填写动作尽量轻量</h2>
+            </div>
+            <p data-i18n="contactDescription">
+              提供在线留言、业务部门联系方式、FAQ 搜索和附件上传能力。
+            </p>
+          </div>
+
+          <div class="contact-layout">
+            <article class="contact-panel">
+              <div class="panel-header">
+                <h3 data-i18n="contactInfoTitle">联系信息</h3>
+                <button class="solid-pill" type="button" data-open-quote>
+                  <span data-i18n="contactPrimaryCta">发起项目咨询</span>
+                </button>
+              </div>
+              <div class="contact-card-list" id="contact-card-list"></div>
+              <div class="service-rail" id="service-rail"></div>
+            </article>
+
+            <article class="faq-panel">
+              <div class="panel-header">
+                <h3 data-i18n="faqTitle">常见问题</h3>
+              </div>
+              <label class="toolbar-label" for="faq-search" data-i18n="faqSearchLabel">搜索 FAQ</label>
+              <input id="faq-search" class="toolbar-input" type="search" autocomplete="off" spellcheck="false" placeholder="搜索交期、认证、售后或物流问题…" />
+              <div class="faq-list" id="faq-list"></div>
+            </article>
+
+            <article class="form-panel">
+              <div class="panel-header">
+                <h3 data-i18n="formTitle">在线留言</h3>
+              </div>
+              <form id="contact-form" class="contact-form">
+                <label>
+                  <span data-i18n="fieldName">姓名</span>
+                  <input name="name" type="text" autocomplete="name" required />
+                </label>
+                <label>
+                  <span data-i18n="fieldCompany">公司名称</span>
+                  <input name="company" type="text" autocomplete="organization" required />
+                </label>
+                <label>
+                  <span data-i18n="fieldPhone">联系电话</span>
+                  <input name="phone" type="tel" inputmode="tel" autocomplete="tel" required />
+                </label>
+                <label>
+                  <span data-i18n="fieldEmail">邮箱</span>
+                  <input name="email" type="email" autocomplete="email" spellcheck="false" required />
+                </label>
+                <label>
+                  <span data-i18n="fieldDemand">需求描述</span>
+                  <textarea name="message" rows="5" required></textarea>
+                </label>
+                <label>
+                  <span data-i18n="fieldAttachment">附件上传</span>
+                  <input name="attachment" type="file" />
+                </label>
+                <button class="solid-pill" type="submit" data-i18n="submitForm">提交咨询</button>
+                <p class="form-feedback" id="contact-feedback" aria-live="polite"></p>
+              </form>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-brand">
+          <strong>曜科智造</strong>
+          <p data-i18n="footerDescription">
+            以精密制造、自动化装配和质量系统能力，服务下一代高可靠产业链。
+          </p>
+        </div>
+        <div class="footer-links">
+          <a href="#solutions" data-i18n="navSolutions">解决方案</a>
+          <a href="#cases" data-i18n="navCases">客户案例</a>
+          <a href="#technology" data-i18n="navTech">技术能力</a>
+          <a href="#about" data-i18n="navAbout">关于我们</a>
+          <a href="#insights" data-i18n="navInsights">新闻中心</a>
+          <a href="#contact" data-i18n="navContact">联系我们</a>
+        </div>
+        <div class="footer-meta">
+          <span>Tel. +86 755 8658 2028</span>
+          <span>Mail. hello@lumacore-mfg.com</span>
+          <span data-i18n="footerLegal">ICP备案信息待补充 | 隐私政策 | 法律条款</span>
+        </div>
+      </footer>
+    </div>
+
+    <div class="floating-actions">
+      <button class="solid-pill floating-quote" type="button" data-open-quote>
+        <span data-i18n="floatingCta">在线询价</span>
+      </button>
+    </div>
+
+    <aside class="ask-bar" aria-label="Quick inquiry">
+      <button class="ask-bar-trigger" type="button" data-open-quote>
+        <span class="ask-bar-title" data-i18n="askBarTitle">在线咨询</span>
+        <span class="ask-bar-copy" data-i18n="askBarCopy">告诉我们你的工艺目标、交付周期或认证要求</span>
+      </button>
+      <a class="ask-bar-link" href="#contact" data-i18n="askBarAction">预约项目沟通</a>
+    </aside>
+
+    <div class="overlay" id="search-overlay" hidden>
+      <div class="overlay-backdrop" data-close-search></div>
+      <section class="overlay-panel search-panel" aria-labelledby="search-title" aria-modal="true" role="dialog">
+        <div class="overlay-header">
+          <div>
+            <div class="section-chip" data-i18n="searchEyebrow">SEARCH</div>
+            <h2 id="search-title" data-i18n="searchTitle">跨方案、案例、资讯与 FAQ 的全站搜索</h2>
+          </div>
+          <button class="circle-button" type="button" data-close-search aria-label="关闭搜索">
+            <span>×</span>
+          </button>
+        </div>
+        <label class="toolbar-label" for="global-search-input" data-i18n="searchInputLabel">输入关键词</label>
+        <input
+          id="global-search-input"
+          class="toolbar-input overlay-search-input"
+          type="search"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="搜索产品名称、行业、认证、文章或常见问题…"
+        />
+        <div class="search-results" id="search-results"></div>
+      </section>
+    </div>
+
+    <div class="overlay" id="quote-overlay" hidden>
+      <div class="overlay-backdrop" data-close-quote></div>
+      <section class="overlay-panel quote-panel" aria-labelledby="quote-title" aria-modal="true" role="dialog">
+        <div class="overlay-header">
+          <div>
+            <div class="section-chip" data-i18n="quoteEyebrow">PROJECT INQUIRY</div>
+            <h2 id="quote-title" data-i18n="quoteTitle">告诉我们你的行业、目标节拍和关键约束</h2>
+          </div>
+          <button class="circle-button" type="button" data-close-quote aria-label="关闭询价">
+            <span>×</span>
+          </button>
+        </div>
+
+        <form id="quote-form" class="quote-form">
+          <label>
+            <span data-i18n="fieldName">姓名</span>
+            <input name="name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            <span data-i18n="fieldCompany">公司名称</span>
+            <input name="company" type="text" autocomplete="organization" required />
+          </label>
+          <label>
+            <span data-i18n="fieldIndustry">所属行业</span>
+            <select name="industry" required id="quote-industry"></select>
+          </label>
+          <label>
+            <span data-i18n="fieldEmail">邮箱</span>
+            <input name="email" type="email" autocomplete="email" spellcheck="false" required />
+          </label>
+          <label class="full-width">
+            <span data-i18n="fieldDemand">需求描述</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <label>
+            <span data-i18n="fieldTimeline">预期时间</span>
+            <input name="timeline" type="text" placeholder="例如 8 周内完成打样" />
+          </label>
+          <label>
+            <span data-i18n="fieldAttachment">附件上传</span>
+            <input name="attachment" type="file" />
+          </label>
+          <div class="form-actions full-width">
+            <button class="solid-pill" type="submit" data-i18n="submitQuote">获取报价</button>
+            <p class="form-feedback" id="quote-feedback" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </div>
+
+    <noscript>
+      <div class="noscript-banner">This site works best with JavaScript enabled.</div>
+    </noscript>
+
+    <script src="./main.js" defer></script>
+  </body>
+</html>
